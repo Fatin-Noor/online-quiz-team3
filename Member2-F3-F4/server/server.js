@@ -1,0 +1,1 @@
+import express from 'express';import cors from 'cors';import routes from './routes.js';const app=express();app.use(cors());app.use(express.json());app.get('/api/health',(q,s)=>s.json({ok:true,member:'Member 2'}));app.use('/api',routes);app.listen(3002,()=>console.log('Member 2 API http://localhost:3002'));

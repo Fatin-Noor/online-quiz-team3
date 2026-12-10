@@ -1,0 +1,1 @@
+All three member ZIPs contain the same seed-data.js and the same three JSON storage files. Run `npm run seed` inside server to create identical demo records. This is a local development seed, not live cross-computer synchronization. Keep one canonical shared data folder during final integration.
