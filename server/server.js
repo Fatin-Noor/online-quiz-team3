@@ -1,0 +1,1 @@
+import express from 'express';import cors from 'cors';import {registerRoutes} from './auth.js';const app=express();app.use(cors());app.use(express.json());app.get('/api/health',(q,s)=>s.json({ok:true}));registerRoutes(app);app.listen(3001,()=>console.log('Member 1 API http://localhost:3001'));
